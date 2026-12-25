@@ -1,7 +1,7 @@
-# 💻 SMART-OS – INTELLIGENT 3D DASHBOARD
+# 💻 SMART-OS – INTELLIGENT SCHEDULING VISUALIZATION SYSTEM
 
 ## **PROJECT OVERVIEW**
-SMART-OS is an interactive operating system simulation project designed to demonstrate **CPU SCHEDULING ALGORITHMS** through a modern and interactive 3D dashboard.
+SMART-OS is an interactive operating system simulation project designed to demonstrate **CPU SCHEDULING ALGORITHMS** through an interactive 3D dashboard.
 
 The project combines **OPERATING SYSTEM CONCEPTS**, visualization, and intelligent decision-making to make process scheduling easier to understand.
 
@@ -9,7 +9,7 @@ The project combines **OPERATING SYSTEM CONCEPTS**, visualization, and intellige
 - Simulate different **CPU SCHEDULING ALGORITHMS**.
 - Visualize process execution and scheduling.
 - Compare scheduling performance.
-- Provide an interactive dashboard for users.
+- Provide an interactive dashboard.
 - Introduce intelligent scheduling recommendations.
 
 ## **SCHEDULING ALGORITHMS**
